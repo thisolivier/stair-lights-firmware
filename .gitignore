@@ -1,0 +1,35 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+
+# Host test build artifacts
+firmware/test/build/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Compiled objects
+*.o
+*.a
+*.so
+*.dylib
+
+# macOS
+.DS_Store
+
+# Editor/IDE
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Claude Code local config (session-specific)
+.claude/settings.local.json
+
+# Working trees
+working-trees/
